@@ -1,0 +1,35 @@
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Raw data and datasets - excluded until reviewed
+*.csv
+
+# Backup files
+backtest_walk_forward_v1_backup.py.py
+*.bak
+*.backup
+
+
+# Unidentified empty file
+/python
